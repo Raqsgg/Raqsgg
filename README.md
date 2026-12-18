@@ -1,4 +1,4 @@
-### Raqsgg
+<p><img src="./assets/banner.png" alt="Raqsgg" width="100%" /></p>
 
 I build things whenever an idea clicks: scrapers, Telegram bots, reverse-engineering tools, automation systems, CLI utilities across whatever stack fits the task. Most repos here start as practical tools made for real use and shared as-is.
 
